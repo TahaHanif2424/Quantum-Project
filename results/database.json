@@ -1,0 +1,978 @@
+{
+ "seed": 420,
+ "fields": {
+  "dept": {
+   "bits": 2,
+   "values": [
+    "CS",
+    "EE",
+    "Math",
+    "Physics"
+   ],
+   "description": "department"
+  },
+  "gpa": {
+   "bits": 3,
+   "values": [
+    2.0,
+    2.25,
+    2.5,
+    2.75,
+    3.0,
+    3.25,
+    3.5,
+    3.75
+   ],
+   "description": "academic performance (GPA, 0.25 steps)"
+  },
+  "age": {
+   "bits": 3,
+   "values": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "description": "age in years"
+  },
+  "eligible": {
+   "bits": 1,
+   "values": [
+    false,
+    true
+   ],
+   "description": "scholarship eligibility"
+  }
+ },
+ "sizes": {
+  "16": {
+   "records": [
+    {
+     "index": 0,
+     "name": "S000",
+     "dept": "CS",
+     "gpa": 3.5,
+     "age": 18,
+     "eligible": false
+    },
+    {
+     "index": 1,
+     "name": "S001",
+     "dept": "Physics",
+     "gpa": 3.75,
+     "age": 19,
+     "eligible": true
+    },
+    {
+     "index": 2,
+     "name": "S002",
+     "dept": "CS",
+     "gpa": 3.5,
+     "age": 21,
+     "eligible": false
+    },
+    {
+     "index": 3,
+     "name": "S003",
+     "dept": "Physics",
+     "gpa": 2.75,
+     "age": 22,
+     "eligible": false
+    },
+    {
+     "index": 4,
+     "name": "S004",
+     "dept": "Math",
+     "gpa": 2.25,
+     "age": 18,
+     "eligible": false
+    },
+    {
+     "index": 5,
+     "name": "S005",
+     "dept": "Math",
+     "gpa": 3.0,
+     "age": 20,
+     "eligible": false
+    },
+    {
+     "index": 6,
+     "name": "S006",
+     "dept": "CS",
+     "gpa": 3.5,
+     "age": 18,
+     "eligible": true
+    },
+    {
+     "index": 7,
+     "name": "S007",
+     "dept": "CS",
+     "gpa": 2.5,
+     "age": 18,
+     "eligible": true
+    },
+    {
+     "index": 8,
+     "name": "S008",
+     "dept": "CS",
+     "gpa": 3.5,
+     "age": 18,
+     "eligible": true
+    },
+    {
+     "index": 9,
+     "name": "S009",
+     "dept": "CS",
+     "gpa": 2.75,
+     "age": 19,
+     "eligible": false
+    },
+    {
+     "index": 10,
+     "name": "S010",
+     "dept": "Physics",
+     "gpa": 3.0,
+     "age": 19,
+     "eligible": false
+    },
+    {
+     "index": 11,
+     "name": "S011",
+     "dept": "EE",
+     "gpa": 2.75,
+     "age": 20,
+     "eligible": false
+    },
+    {
+     "index": 12,
+     "name": "S012",
+     "dept": "Math",
+     "gpa": 3.0,
+     "age": 19,
+     "eligible": false
+    },
+    {
+     "index": 13,
+     "name": "S013",
+     "dept": "CS",
+     "gpa": 3.5,
+     "age": 18,
+     "eligible": true
+    },
+    {
+     "index": 14,
+     "name": "S014",
+     "dept": "Physics",
+     "gpa": 3.0,
+     "age": 25,
+     "eligible": false
+    },
+    {
+     "index": 15,
+     "name": "S015",
+     "dept": "Physics",
+     "gpa": 3.75,
+     "age": 19,
+     "eligible": true
+    }
+   ],
+   "queries": {
+    "zero": {
+     "criteria": [
+      "dept=EE",
+      "gpa>=3.5",
+      "age<=21",
+      "eligible=yes"
+     ],
+     "matches": [],
+     "encodings": [
+      {
+       "criterion": "dept = EE",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1,
+         "1": 0
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.5",
+       "allowed_codes": [
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age <= 21",
+       "allowed_codes": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "cubes": [
+        {
+         "2": 0
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = True",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1
+        }
+       ]
+      }
+     ]
+    },
+    "one": {
+     "criteria": [
+      "dept=CS",
+      "gpa>=3.5",
+      "age>=20",
+      "eligible=no"
+     ],
+     "matches": [
+      2
+     ],
+     "encodings": [
+      {
+       "criterion": "dept = CS",
+       "allowed_codes": [
+        0
+       ],
+       "cubes": [
+        {
+         "0": 0,
+         "1": 0
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.5",
+       "allowed_codes": [
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age >= 20",
+       "allowed_codes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "1": 1,
+         "2": 0
+        },
+        {
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = False",
+       "allowed_codes": [
+        0
+       ],
+       "cubes": [
+        {
+         "0": 0
+        }
+       ]
+      }
+     ]
+    },
+    "two": {
+     "criteria": [
+      "dept=Physics",
+      "gpa>=3.5",
+      "age<=19",
+      "eligible=yes"
+     ],
+     "matches": [
+      1,
+      15
+     ],
+     "encodings": [
+      {
+       "criterion": "dept = Physics",
+       "allowed_codes": [
+        3
+       ],
+       "cubes": [
+        {
+         "0": 1,
+         "1": 1
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.5",
+       "allowed_codes": [
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age <= 19",
+       "allowed_codes": [
+        0,
+        1
+       ],
+       "cubes": [
+        {
+         "1": 0,
+         "2": 0
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = True",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1
+        }
+       ]
+      }
+     ]
+    },
+    "three": {
+     "criteria": [
+      "dept=CS",
+      "gpa>=3.5",
+      "age<=19",
+      "eligible=yes"
+     ],
+     "matches": [
+      6,
+      8,
+      13
+     ],
+     "encodings": [
+      {
+       "criterion": "dept = CS",
+       "allowed_codes": [
+        0
+       ],
+       "cubes": [
+        {
+         "0": 0,
+         "1": 0
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.5",
+       "allowed_codes": [
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age <= 19",
+       "allowed_codes": [
+        0,
+        1
+       ],
+       "cubes": [
+        {
+         "1": 0,
+         "2": 0
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = True",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "32": {
+   "records": [
+    {
+     "index": 0,
+     "name": "S000",
+     "dept": "Physics",
+     "gpa": 3.25,
+     "age": 22,
+     "eligible": true
+    },
+    {
+     "index": 1,
+     "name": "S001",
+     "dept": "Physics",
+     "gpa": 3.25,
+     "age": 19,
+     "eligible": true
+    },
+    {
+     "index": 2,
+     "name": "S002",
+     "dept": "CS",
+     "gpa": 3.25,
+     "age": 18,
+     "eligible": true
+    },
+    {
+     "index": 3,
+     "name": "S003",
+     "dept": "CS",
+     "gpa": 2.5,
+     "age": 19,
+     "eligible": false
+    },
+    {
+     "index": 4,
+     "name": "S004",
+     "dept": "Physics",
+     "gpa": 2.75,
+     "age": 22,
+     "eligible": false
+    },
+    {
+     "index": 5,
+     "name": "S005",
+     "dept": "CS",
+     "gpa": 2.5,
+     "age": 23,
+     "eligible": true
+    },
+    {
+     "index": 6,
+     "name": "S006",
+     "dept": "EE",
+     "gpa": 3.0,
+     "age": 20,
+     "eligible": false
+    },
+    {
+     "index": 7,
+     "name": "S007",
+     "dept": "Physics",
+     "gpa": 3.25,
+     "age": 21,
+     "eligible": true
+    },
+    {
+     "index": 8,
+     "name": "S008",
+     "dept": "EE",
+     "gpa": 3.0,
+     "age": 19,
+     "eligible": false
+    },
+    {
+     "index": 9,
+     "name": "S009",
+     "dept": "EE",
+     "gpa": 3.0,
+     "age": 20,
+     "eligible": false
+    },
+    {
+     "index": 10,
+     "name": "S010",
+     "dept": "EE",
+     "gpa": 3.0,
+     "age": 24,
+     "eligible": false
+    },
+    {
+     "index": 11,
+     "name": "S011",
+     "dept": "Math",
+     "gpa": 3.5,
+     "age": 20,
+     "eligible": true
+    },
+    {
+     "index": 12,
+     "name": "S012",
+     "dept": "CS",
+     "gpa": 2.75,
+     "age": 18,
+     "eligible": false
+    },
+    {
+     "index": 13,
+     "name": "S013",
+     "dept": "Physics",
+     "gpa": 2.5,
+     "age": 21,
+     "eligible": false
+    },
+    {
+     "index": 14,
+     "name": "S014",
+     "dept": "Physics",
+     "gpa": 2.75,
+     "age": 24,
+     "eligible": true
+    },
+    {
+     "index": 15,
+     "name": "S015",
+     "dept": "Physics",
+     "gpa": 3.25,
+     "age": 20,
+     "eligible": false
+    },
+    {
+     "index": 16,
+     "name": "S016",
+     "dept": "CS",
+     "gpa": 2.25,
+     "age": 20,
+     "eligible": false
+    },
+    {
+     "index": 17,
+     "name": "S017",
+     "dept": "Math",
+     "gpa": 3.25,
+     "age": 19,
+     "eligible": true
+    },
+    {
+     "index": 18,
+     "name": "S018",
+     "dept": "Physics",
+     "gpa": 3.5,
+     "age": 19,
+     "eligible": false
+    },
+    {
+     "index": 19,
+     "name": "S019",
+     "dept": "Physics",
+     "gpa": 2.75,
+     "age": 21,
+     "eligible": false
+    },
+    {
+     "index": 20,
+     "name": "S020",
+     "dept": "Math",
+     "gpa": 3.25,
+     "age": 18,
+     "eligible": true
+    },
+    {
+     "index": 21,
+     "name": "S021",
+     "dept": "Math",
+     "gpa": 2.75,
+     "age": 21,
+     "eligible": false
+    },
+    {
+     "index": 22,
+     "name": "S022",
+     "dept": "EE",
+     "gpa": 3.75,
+     "age": 23,
+     "eligible": true
+    },
+    {
+     "index": 23,
+     "name": "S023",
+     "dept": "Math",
+     "gpa": 2.75,
+     "age": 18,
+     "eligible": false
+    },
+    {
+     "index": 24,
+     "name": "S024",
+     "dept": "Math",
+     "gpa": 2.5,
+     "age": 21,
+     "eligible": false
+    },
+    {
+     "index": 25,
+     "name": "S025",
+     "dept": "CS",
+     "gpa": 3.25,
+     "age": 21,
+     "eligible": true
+    },
+    {
+     "index": 26,
+     "name": "S026",
+     "dept": "Physics",
+     "gpa": 3.75,
+     "age": 20,
+     "eligible": true
+    },
+    {
+     "index": 27,
+     "name": "S027",
+     "dept": "CS",
+     "gpa": 3.75,
+     "age": 20,
+     "eligible": false
+    },
+    {
+     "index": 28,
+     "name": "S028",
+     "dept": "EE",
+     "gpa": 2.5,
+     "age": 23,
+     "eligible": false
+    },
+    {
+     "index": 29,
+     "name": "S029",
+     "dept": "Physics",
+     "gpa": 2.25,
+     "age": 23,
+     "eligible": false
+    },
+    {
+     "index": 30,
+     "name": "S030",
+     "dept": "Physics",
+     "gpa": 3.5,
+     "age": 18,
+     "eligible": false
+    },
+    {
+     "index": 31,
+     "name": "S031",
+     "dept": "Math",
+     "gpa": 3.5,
+     "age": 25,
+     "eligible": true
+    }
+   ],
+   "queries": {
+    "zero": {
+     "criteria": [
+      "dept=EE",
+      "gpa>=3.5",
+      "age<=21",
+      "eligible=yes"
+     ],
+     "matches": [],
+     "encodings": [
+      {
+       "criterion": "dept = EE",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1,
+         "1": 0
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.5",
+       "allowed_codes": [
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age <= 21",
+       "allowed_codes": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "cubes": [
+        {
+         "2": 0
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = True",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1
+        }
+       ]
+      }
+     ]
+    },
+    "one": {
+     "criteria": [
+      "dept=Math",
+      "gpa>=3.5",
+      "age<=21",
+      "eligible=yes"
+     ],
+     "matches": [
+      11
+     ],
+     "encodings": [
+      {
+       "criterion": "dept = Math",
+       "allowed_codes": [
+        2
+       ],
+       "cubes": [
+        {
+         "0": 0,
+         "1": 1
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.5",
+       "allowed_codes": [
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age <= 21",
+       "allowed_codes": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "cubes": [
+        {
+         "2": 0
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = True",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1
+        }
+       ]
+      }
+     ]
+    },
+    "two": {
+     "criteria": [
+      "dept=CS",
+      "gpa>=3.25",
+      "age<=21",
+      "eligible=yes"
+     ],
+     "matches": [
+      2,
+      25
+     ],
+     "encodings": [
+      {
+       "criterion": "dept = CS",
+       "allowed_codes": [
+        0
+       ],
+       "cubes": [
+        {
+         "0": 0,
+         "1": 0
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.25",
+       "allowed_codes": [
+        5,
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "0": 1,
+         "1": 0,
+         "2": 1
+        },
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age <= 21",
+       "allowed_codes": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "cubes": [
+        {
+         "2": 0
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = True",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1
+        }
+       ]
+      }
+     ]
+    },
+    "four": {
+     "criteria": [
+      "dept=Physics",
+      "gpa>=3.25",
+      "age<=22",
+      "eligible=yes"
+     ],
+     "matches": [
+      0,
+      1,
+      7,
+      26
+     ],
+     "encodings": [
+      {
+       "criterion": "dept = Physics",
+       "allowed_codes": [
+        3
+       ],
+       "cubes": [
+        {
+         "0": 1,
+         "1": 1
+        }
+       ]
+      },
+      {
+       "criterion": "gpa >= 3.25",
+       "allowed_codes": [
+        5,
+        6,
+        7
+       ],
+       "cubes": [
+        {
+         "0": 1,
+         "1": 0,
+         "2": 1
+        },
+        {
+         "1": 1,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "age <= 22",
+       "allowed_codes": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "cubes": [
+        {
+         "2": 0
+        },
+        {
+         "0": 0,
+         "1": 0,
+         "2": 1
+        }
+       ]
+      },
+      {
+       "criterion": "eligible = True",
+       "allowed_codes": [
+        1
+       ],
+       "cubes": [
+        {
+         "0": 1
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

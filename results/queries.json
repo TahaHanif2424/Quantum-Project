@@ -1,0 +1,539 @@
+{
+ "per_query": {
+  "16/zero": {
+   "N": 16,
+   "M": 0,
+   "classical_mean": 16.0,
+   "classical_std": 0.0,
+   "classical_expected": 16,
+   "classical_worst": 16,
+   "known_m_k": 0,
+   "known_m_p": 0.0,
+   "known_m_expected_total": null,
+   "bbht": {
+    "2": {
+     "budget": 8,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 2.2222,
+     "mean_verify": 5.07805,
+     "mean_total": 7.30025
+    },
+    "3": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 4.23405,
+     "mean_verify": 6.96705,
+     "mean_total": 11.2011
+    },
+    "4": {
+     "budget": 16,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 6.4024,
+     "mean_verify": 8.59565,
+     "mean_total": 14.99805
+    },
+    "6": {
+     "budget": 24,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 11.18845,
+     "mean_verify": 11.79585,
+     "mean_total": 22.9843
+    },
+    "8": {
+     "budget": 32,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 16.0021,
+     "mean_verify": 14.99645,
+     "mean_total": 30.99855
+    },
+    "12": {
+     "budget": 48,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 25.60285,
+     "mean_verify": 21.3908,
+     "mean_total": 46.99365
+    }
+   }
+  },
+  "16/one": {
+   "N": 16,
+   "M": 1,
+   "classical_mean": 8.46285,
+   "classical_std": 4.619222865104042,
+   "classical_expected": 8.5,
+   "classical_worst": 16,
+   "known_m_k": 3,
+   "known_m_p": 0.9613189697265588,
+   "known_m_expected_total": 4.160949826193251,
+   "bbht": {
+    "2": {
+     "budget": 8,
+     "trials": 20000,
+     "found_rate": 0.8,
+     "mean_oracle": 1.4183,
+     "mean_verify": 3.57815,
+     "mean_total": 4.99645
+    },
+    "3": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.96265,
+     "mean_oracle": 1.75515,
+     "mean_verify": 3.8331,
+     "mean_total": 5.58825
+    },
+    "4": {
+     "budget": 16,
+     "trials": 20000,
+     "found_rate": 0.995,
+     "mean_oracle": 1.8311,
+     "mean_verify": 3.86505,
+     "mean_total": 5.69615
+    },
+    "6": {
+     "budget": 24,
+     "trials": 20000,
+     "found_rate": 0.99995,
+     "mean_oracle": 1.85895,
+     "mean_verify": 3.888,
+     "mean_total": 5.74695
+    },
+    "8": {
+     "budget": 32,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.8622,
+     "mean_verify": 3.8763,
+     "mean_total": 5.7385
+    },
+    "12": {
+     "budget": 48,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.84845,
+     "mean_verify": 3.86825,
+     "mean_total": 5.7167
+    }
+   }
+  },
+  "16/two": {
+   "N": 16,
+   "M": 2,
+   "classical_mean": 5.7023,
+   "classical_std": 3.6460354784340754,
+   "classical_expected": 5.666666666666667,
+   "classical_worst": 15,
+   "known_m_k": 2,
+   "known_m_p": 0.9453124999999976,
+   "known_m_expected_total": 3.1735537190082725,
+   "bbht": {
+    "2": {
+     "budget": 8,
+     "trials": 20000,
+     "found_rate": 0.9626,
+     "mean_oracle": 0.97115,
+     "mean_verify": 2.79285,
+     "mean_total": 3.764
+    },
+    "3": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.99555,
+     "mean_oracle": 1.0417,
+     "mean_verify": 2.8593,
+     "mean_total": 3.901
+    },
+    "4": {
+     "budget": 16,
+     "trials": 20000,
+     "found_rate": 0.9988,
+     "mean_oracle": 1.04025,
+     "mean_verify": 2.8328,
+     "mean_total": 3.87305
+    },
+    "6": {
+     "budget": 24,
+     "trials": 20000,
+     "found_rate": 0.99995,
+     "mean_oracle": 1.0517,
+     "mean_verify": 2.8568,
+     "mean_total": 3.9085
+    },
+    "8": {
+     "budget": 32,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.0455,
+     "mean_verify": 2.8453,
+     "mean_total": 3.8908
+    },
+    "12": {
+     "budget": 48,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.0542,
+     "mean_verify": 2.8611,
+     "mean_total": 3.9153
+    }
+   }
+  },
+  "16/three": {
+   "N": 16,
+   "M": 3,
+   "classical_mean": 4.23285,
+   "classical_std": 2.8823481534158915,
+   "classical_expected": 4.25,
+   "classical_worst": 14,
+   "known_m_k": 1,
+   "known_m_p": 0.9492187499999984,
+   "known_m_expected_total": 2.106995884773666,
+   "bbht": {
+    "2": {
+     "budget": 8,
+     "trials": 20000,
+     "found_rate": 0.9835,
+     "mean_oracle": 0.7438,
+     "mean_verify": 2.4169,
+     "mean_total": 3.1607
+    },
+    "3": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.99685,
+     "mean_oracle": 0.76835,
+     "mean_verify": 2.43535,
+     "mean_total": 3.2037
+    },
+    "4": {
+     "budget": 16,
+     "trials": 20000,
+     "found_rate": 0.999,
+     "mean_oracle": 0.76325,
+     "mean_verify": 2.44115,
+     "mean_total": 3.2044
+    },
+    "6": {
+     "budget": 24,
+     "trials": 20000,
+     "found_rate": 0.99975,
+     "mean_oracle": 0.77445,
+     "mean_verify": 2.4147,
+     "mean_total": 3.18915
+    },
+    "8": {
+     "budget": 32,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 0.76815,
+     "mean_verify": 2.42305,
+     "mean_total": 3.1912
+    },
+    "12": {
+     "budget": 48,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 0.7808,
+     "mean_verify": 2.42935,
+     "mean_total": 3.21015
+    }
+   }
+  },
+  "32/zero": {
+   "N": 32,
+   "M": 0,
+   "classical_mean": 32.0,
+   "classical_std": 0.0,
+   "classical_expected": 32,
+   "classical_worst": 32,
+   "known_m_k": 0,
+   "known_m_p": 0.0,
+   "known_m_expected_total": null,
+   "bbht": {
+    "2": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 4.21125,
+     "mean_verify": 6.9845,
+     "mean_total": 11.19575
+    },
+    "3": {
+     "budget": 17,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 6.9035,
+     "mean_verify": 8.74215,
+     "mean_total": 15.64565
+    },
+    "4": {
+     "budget": 23,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 10.87675,
+     "mean_verify": 10.47495,
+     "mean_total": 21.3517
+    },
+    "6": {
+     "budget": 34,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 18.7251,
+     "mean_verify": 13.6162,
+     "mean_total": 32.3413
+    },
+    "8": {
+     "budget": 46,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 27.281,
+     "mean_verify": 17.04925,
+     "mean_total": 44.33025
+    },
+    "12": {
+     "budget": 68,
+     "trials": 20000,
+     "found_rate": 0.0,
+     "mean_oracle": 42.99665,
+     "mean_verify": 23.33015,
+     "mean_total": 66.3268
+    }
+   }
+  },
+  "32/one": {
+   "N": 32,
+   "M": 1,
+   "classical_mean": 16.54825,
+   "classical_std": 9.244596905084613,
+   "classical_expected": 16.5,
+   "classical_worst": 32,
+   "known_m_k": 4,
+   "known_m_p": 0.9991823155432881,
+   "known_m_expected_total": 5.004091768058702,
+   "bbht": {
+    "2": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.7965,
+     "mean_oracle": 2.57155,
+     "mean_verify": 4.87715,
+     "mean_total": 7.4487
+    },
+    "3": {
+     "budget": 17,
+     "trials": 20000,
+     "found_rate": 0.93915,
+     "mean_oracle": 3.1073,
+     "mean_verify": 5.17085,
+     "mean_total": 8.27815
+    },
+    "4": {
+     "budget": 23,
+     "trials": 20000,
+     "found_rate": 0.99385,
+     "mean_oracle": 3.3481,
+     "mean_verify": 5.27575,
+     "mean_total": 8.62385
+    },
+    "6": {
+     "budget": 34,
+     "trials": 20000,
+     "found_rate": 0.99995,
+     "mean_oracle": 3.33485,
+     "mean_verify": 5.24085,
+     "mean_total": 8.5757
+    },
+    "8": {
+     "budget": 46,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 3.3423,
+     "mean_verify": 5.2521,
+     "mean_total": 8.5944
+    },
+    "12": {
+     "budget": 68,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 3.3333,
+     "mean_verify": 5.2433,
+     "mean_total": 8.5766
+    }
+   }
+  },
+  "32/two": {
+   "N": 32,
+   "M": 2,
+   "classical_mean": 10.9657,
+   "classical_std": 7.356685633490124,
+   "classical_expected": 11.0,
+   "classical_worst": 31,
+   "known_m_k": 3,
+   "known_m_p": 0.9613189697265593,
+   "known_m_expected_total": 4.160949826193249,
+   "bbht": {
+    "2": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.963,
+     "mean_oracle": 1.7604,
+     "mean_verify": 3.816,
+     "mean_total": 5.5764
+    },
+    "3": {
+     "budget": 17,
+     "trials": 20000,
+     "found_rate": 0.9934,
+     "mean_oracle": 1.8545,
+     "mean_verify": 3.8865,
+     "mean_total": 5.741
+    },
+    "4": {
+     "budget": 23,
+     "trials": 20000,
+     "found_rate": 0.99885,
+     "mean_oracle": 1.86765,
+     "mean_verify": 3.8754,
+     "mean_total": 5.74305
+    },
+    "6": {
+     "budget": 34,
+     "trials": 20000,
+     "found_rate": 0.99955,
+     "mean_oracle": 1.875,
+     "mean_verify": 3.8634,
+     "mean_total": 5.7384
+    },
+    "8": {
+     "budget": 46,
+     "trials": 20000,
+     "found_rate": 0.99995,
+     "mean_oracle": 1.86835,
+     "mean_verify": 3.8711,
+     "mean_total": 5.73945
+    },
+    "12": {
+     "budget": 68,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.894,
+     "mean_verify": 3.8893,
+     "mean_total": 5.7833
+    }
+   }
+  },
+  "32/four": {
+   "N": 32,
+   "M": 4,
+   "classical_mean": 6.5578,
+   "classical_std": 4.938183791638379,
+   "classical_expected": 6.6,
+   "classical_worst": 29,
+   "known_m_k": 2,
+   "known_m_p": 0.945312499999997,
+   "known_m_expected_total": 3.1735537190082743,
+   "bbht": {
+    "2": {
+     "budget": 12,
+     "trials": 20000,
+     "found_rate": 0.996,
+     "mean_oracle": 1.03885,
+     "mean_verify": 2.84735,
+     "mean_total": 3.8862
+    },
+    "3": {
+     "budget": 17,
+     "trials": 20000,
+     "found_rate": 0.99895,
+     "mean_oracle": 1.0326,
+     "mean_verify": 2.8301,
+     "mean_total": 3.8627
+    },
+    "4": {
+     "budget": 23,
+     "trials": 20000,
+     "found_rate": 0.9993,
+     "mean_oracle": 1.0481,
+     "mean_verify": 2.8419,
+     "mean_total": 3.89
+    },
+    "6": {
+     "budget": 34,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.05635,
+     "mean_verify": 2.85555,
+     "mean_total": 3.9119
+    },
+    "8": {
+     "budget": 46,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.054,
+     "mean_verify": 2.8467,
+     "mean_total": 3.9007
+    },
+    "12": {
+     "budget": 68,
+     "trials": 20000,
+     "found_rate": 1.0,
+     "mean_oracle": 1.0562,
+     "mean_verify": 2.83335,
+     "mean_total": 3.88955
+    }
+   }
+  }
+ },
+ "scaling": {
+  "16": {
+   "classical_expected": 8.5,
+   "classical_worst": 16,
+   "k_opt": 3,
+   "p_opt": 0.9613189697265588,
+   "known_m_expected_total": 4.160949826193251,
+   "bbht_unbounded_mean_total": 5.7078,
+   "bbht_unbounded_mean_oracle": 1.8532
+  },
+  "32": {
+   "classical_expected": 16.5,
+   "classical_worst": 32,
+   "k_opt": 4,
+   "p_opt": 0.9991823155432881,
+   "known_m_expected_total": 5.004091768058702,
+   "bbht_unbounded_mean_total": 8.5306,
+   "bbht_unbounded_mean_oracle": 3.3276
+  },
+  "64": {
+   "classical_expected": 32.5,
+   "classical_worst": 64,
+   "k_opt": 6,
+   "p_opt": 0.9965856807867973,
+   "known_m_expected_total": 7.023982117095591,
+   "bbht_unbounded_mean_total": 12.4984,
+   "bbht_unbounded_mean_oracle": 5.6982
+  },
+  "128": {
+   "classical_expected": 64.5,
+   "classical_worst": 128,
+   "k_opt": 8,
+   "p_opt": 0.9956198656943095,
+   "known_m_expected_total": 9.039594638586006,
+   "bbht_unbounded_mean_total": 18.2424,
+   "bbht_unbounded_mean_oracle": 9.5912
+  }
+ },
+ "budget_factors": [
+  2,
+  3,
+  4,
+  6,
+  8,
+  12
+ ],
+ "trials": 20000
+}

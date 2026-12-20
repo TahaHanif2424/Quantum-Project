@@ -1,0 +1,6789 @@
+{
+ "machine": {
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "cpus": 16,
+  "load_average_1min": 7.67
+ },
+ "per_query": {
+  "16/zero": {
+   "N": 16,
+   "M": 0,
+   "k": 0,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 93,
+      "gates": 93,
+      "counts": {
+       "cx": 61,
+       "mcx4": 32
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 133,
+      "gates": 147,
+      "counts": {
+       "ccx": 56,
+       "cx": 61,
+       "x": 30
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 1504,
+      "gates": 2589,
+      "counts": {
+       "cx": 1021,
+       "h": 320,
+       "t": 640,
+       "tdg": 480,
+       "x": 128
+      },
+      "two_qubit": 1021,
+      "t_count": 1120
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 613,
+      "gates": 881,
+      "counts": {
+       "cx": 397,
+       "h": 62,
+       "t": 224,
+       "tdg": 168,
+       "x": 30
+      },
+      "two_qubit": 397,
+      "t_count": 392
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 4,
+      "counts": {
+       "ccx": 2,
+       "cx": 2
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 3,
+      "gates": 8,
+      "counts": {
+       "ccx": 2,
+       "cx": 2,
+       "x": 4
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 36,
+      "counts": {
+       "cx": 14,
+       "h": 4,
+       "t": 8,
+       "tdg": 6,
+       "x": 4
+      },
+      "two_qubit": 14,
+      "t_count": 14
+     },
+     "clifford_t": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 36,
+      "counts": {
+       "cx": 14,
+       "h": 4,
+       "t": 8,
+       "tdg": 6,
+       "x": 4
+      },
+      "two_qubit": 14,
+      "t_count": 14
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 187,
+     "gates": 195,
+     "counts": {
+      "ccx": 4,
+      "cx": 126,
+      "mcx4": 64,
+      "mcz3": 1
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 269,
+     "gates": 311,
+     "counts": {
+      "ccx": 119,
+      "cx": 126,
+      "h": 2,
+      "x": 64
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3036,
+     "gates": 5297,
+     "counts": {
+      "cx": 2088,
+      "h": 656,
+      "t": 1308,
+      "tdg": 981,
+      "x": 264
+     },
+     "two_qubit": 2088,
+     "t_count": 2289
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1250,
+     "gates": 1865,
+     "counts": {
+      "cx": 840,
+      "h": 128,
+      "t": 476,
+      "tdg": 357,
+      "x": 64
+     },
+     "two_qubit": 840,
+     "t_count": 833
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 17,
+     "counts": {
+      "h": 8,
+      "mcz3": 1,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 7,
+     "gates": 21,
+     "counts": {
+      "ccx": 3,
+      "h": 10,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 63,
+     "counts": {
+      "cx": 18,
+      "h": 16,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    },
+    "clifford_t": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 59,
+     "counts": {
+      "cx": 18,
+      "h": 12,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 192,
+     "gates": 212,
+     "counts": {
+      "ccx": 4,
+      "cx": 126,
+      "h": 8,
+      "mcx4": 64,
+      "mcz3": 2,
+      "x": 8
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 276,
+     "gates": 332,
+     "counts": {
+      "ccx": 122,
+      "cx": 126,
+      "h": 12,
+      "x": 72
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3066,
+     "gates": 5360,
+     "counts": {
+      "cx": 2106,
+      "h": 672,
+      "t": 1320,
+      "tdg": 990,
+      "x": 272
+     },
+     "two_qubit": 2106,
+     "t_count": 2310
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1280,
+     "gates": 1922,
+     "counts": {
+      "cx": 858,
+      "h": 138,
+      "t": 488,
+      "tdg": 366,
+      "x": 72
+     },
+     "two_qubit": 858,
+     "t_count": 854
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 193,
+     "gates": 216,
+     "counts": {
+      "ccx": 4,
+      "cx": 126,
+      "h": 12,
+      "mcx4": 64,
+      "mcz3": 2,
+      "x": 8
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 277,
+     "gates": 336,
+     "counts": {
+      "ccx": 122,
+      "cx": 126,
+      "h": 16,
+      "x": 72
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3067,
+     "gates": 5364,
+     "counts": {
+      "cx": 2106,
+      "h": 676,
+      "t": 1320,
+      "tdg": 990,
+      "x": 272
+     },
+     "two_qubit": 2106,
+     "t_count": 2310
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1281,
+     "gates": 1926,
+     "counts": {
+      "cx": 858,
+      "h": 142,
+      "t": 488,
+      "tdg": 366,
+      "x": 72
+     },
+     "two_qubit": 858,
+     "t_count": 854
+    }
+   },
+   "full_k": 1
+  },
+  "16/one": {
+   "N": 16,
+   "M": 1,
+   "k": 3,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 93,
+      "gates": 93,
+      "counts": {
+       "cx": 61,
+       "mcx4": 32
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 133,
+      "gates": 147,
+      "counts": {
+       "ccx": 56,
+       "cx": 61,
+       "x": 30
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 1504,
+      "gates": 2589,
+      "counts": {
+       "cx": 1021,
+       "h": 320,
+       "t": 640,
+       "tdg": 480,
+       "x": 128
+      },
+      "two_qubit": 1021,
+      "t_count": 1120
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 613,
+      "gates": 881,
+      "counts": {
+       "cx": 397,
+       "h": 62,
+       "t": 224,
+       "tdg": 168,
+       "x": 30
+      },
+      "two_qubit": 397,
+      "t_count": 392
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 2,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "cx": 2
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 4,
+      "gates": 13,
+      "counts": {
+       "ccx": 3,
+       "cx": 2,
+       "x": 8
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 13,
+      "gates": 55,
+      "counts": {
+       "cx": 20,
+       "h": 6,
+       "t": 12,
+       "tdg": 9,
+       "x": 8
+      },
+      "two_qubit": 20,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 13,
+      "gates": 55,
+      "counts": {
+       "cx": 20,
+       "h": 6,
+       "t": 12,
+       "tdg": 9,
+       "x": 8
+      },
+      "two_qubit": 20,
+      "t_count": 21
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 187,
+     "gates": 197,
+     "counts": {
+      "ccx": 6,
+      "cx": 126,
+      "mcx4": 64,
+      "mcz3": 1
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 269,
+     "gates": 319,
+     "counts": {
+      "ccx": 121,
+      "cx": 126,
+      "h": 2,
+      "x": 70
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3036,
+     "gates": 5335,
+     "counts": {
+      "cx": 2100,
+      "h": 660,
+      "t": 1316,
+      "tdg": 987,
+      "x": 272
+     },
+     "two_qubit": 2100,
+     "t_count": 2303
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1250,
+     "gates": 1901,
+     "counts": {
+      "cx": 852,
+      "h": 132,
+      "t": 484,
+      "tdg": 363,
+      "x": 70
+     },
+     "two_qubit": 852,
+     "t_count": 847
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 17,
+     "counts": {
+      "h": 8,
+      "mcz3": 1,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 7,
+     "gates": 21,
+     "counts": {
+      "ccx": 3,
+      "h": 10,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 63,
+     "counts": {
+      "cx": 18,
+      "h": 16,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    },
+    "clifford_t": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 59,
+     "counts": {
+      "cx": 18,
+      "h": 12,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 192,
+     "gates": 214,
+     "counts": {
+      "ccx": 6,
+      "cx": 126,
+      "h": 8,
+      "mcx4": 64,
+      "mcz3": 2,
+      "x": 8
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 276,
+     "gates": 340,
+     "counts": {
+      "ccx": 124,
+      "cx": 126,
+      "h": 12,
+      "x": 78
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3066,
+     "gates": 5398,
+     "counts": {
+      "cx": 2118,
+      "h": 676,
+      "t": 1328,
+      "tdg": 996,
+      "x": 280
+     },
+     "two_qubit": 2118,
+     "t_count": 2324
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1280,
+     "gates": 1958,
+     "counts": {
+      "cx": 870,
+      "h": 142,
+      "t": 496,
+      "tdg": 372,
+      "x": 78
+     },
+     "two_qubit": 870,
+     "t_count": 868
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 577,
+     "gates": 646,
+     "counts": {
+      "ccx": 18,
+      "cx": 378,
+      "h": 28,
+      "mcx4": 192,
+      "mcz3": 6,
+      "x": 24
+     },
+     "two_qubit": 378,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 829,
+     "gates": 1024,
+     "counts": {
+      "ccx": 372,
+      "cx": 378,
+      "h": 40,
+      "x": 234
+     },
+     "two_qubit": 378,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 9199,
+     "gates": 16198,
+     "counts": {
+      "cx": 6354,
+      "h": 2032,
+      "t": 3984,
+      "tdg": 2988,
+      "x": 840
+     },
+     "two_qubit": 6354,
+     "t_count": 6972
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3841,
+     "gates": 5854,
+     "counts": {
+      "cx": 2610,
+      "h": 406,
+      "t": 1488,
+      "tdg": 1116,
+      "x": 234
+     },
+     "two_qubit": 2610,
+     "t_count": 2604
+    }
+   },
+   "full_k": 3
+  },
+  "16/two": {
+   "N": 16,
+   "M": 2,
+   "k": 2,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 93,
+      "gates": 93,
+      "counts": {
+       "cx": 61,
+       "mcx4": 32
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 133,
+      "gates": 147,
+      "counts": {
+       "ccx": 56,
+       "cx": 61,
+       "x": 30
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 1504,
+      "gates": 2589,
+      "counts": {
+       "cx": 1021,
+       "h": 320,
+       "t": 640,
+       "tdg": 480,
+       "x": 128
+      },
+      "two_qubit": 1021,
+      "t_count": 1120
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 613,
+      "gates": 881,
+      "counts": {
+       "cx": 397,
+       "h": 62,
+       "t": 224,
+       "tdg": 168,
+       "x": 30
+      },
+      "two_qubit": 397,
+      "t_count": 392
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 4,
+      "counts": {
+       "ccx": 3,
+       "cx": 1
+      },
+      "two_qubit": 1,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 3,
+      "gates": 8,
+      "counts": {
+       "ccx": 3,
+       "cx": 1,
+       "x": 4
+      },
+      "two_qubit": 1,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 50,
+      "counts": {
+       "cx": 19,
+       "h": 6,
+       "t": 12,
+       "tdg": 9,
+       "x": 4
+      },
+      "two_qubit": 19,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 50,
+      "counts": {
+       "cx": 19,
+       "h": 6,
+       "t": 12,
+       "tdg": 9,
+       "x": 4
+      },
+      "two_qubit": 19,
+      "t_count": 21
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 187,
+     "gates": 195,
+     "counts": {
+      "ccx": 6,
+      "cx": 124,
+      "mcx4": 64,
+      "mcz3": 1
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 269,
+     "gates": 311,
+     "counts": {
+      "ccx": 121,
+      "cx": 124,
+      "h": 2,
+      "x": 64
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3036,
+     "gates": 5325,
+     "counts": {
+      "cx": 2098,
+      "h": 660,
+      "t": 1316,
+      "tdg": 987,
+      "x": 264
+     },
+     "two_qubit": 2098,
+     "t_count": 2303
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1250,
+     "gates": 1893,
+     "counts": {
+      "cx": 850,
+      "h": 132,
+      "t": 484,
+      "tdg": 363,
+      "x": 64
+     },
+     "two_qubit": 850,
+     "t_count": 847
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 17,
+     "counts": {
+      "h": 8,
+      "mcz3": 1,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 7,
+     "gates": 21,
+     "counts": {
+      "ccx": 3,
+      "h": 10,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 63,
+     "counts": {
+      "cx": 18,
+      "h": 16,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    },
+    "clifford_t": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 59,
+     "counts": {
+      "cx": 18,
+      "h": 12,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 192,
+     "gates": 212,
+     "counts": {
+      "ccx": 6,
+      "cx": 124,
+      "h": 8,
+      "mcx4": 64,
+      "mcz3": 2,
+      "x": 8
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 276,
+     "gates": 332,
+     "counts": {
+      "ccx": 124,
+      "cx": 124,
+      "h": 12,
+      "x": 72
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3066,
+     "gates": 5388,
+     "counts": {
+      "cx": 2116,
+      "h": 676,
+      "t": 1328,
+      "tdg": 996,
+      "x": 272
+     },
+     "two_qubit": 2116,
+     "t_count": 2324
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1280,
+     "gates": 1950,
+     "counts": {
+      "cx": 868,
+      "h": 142,
+      "t": 496,
+      "tdg": 372,
+      "x": 72
+     },
+     "two_qubit": 868,
+     "t_count": 868
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 385,
+     "gates": 428,
+     "counts": {
+      "ccx": 12,
+      "cx": 248,
+      "h": 20,
+      "mcx4": 128,
+      "mcz3": 4,
+      "x": 16
+     },
+     "two_qubit": 248,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 553,
+     "gates": 668,
+     "counts": {
+      "ccx": 248,
+      "cx": 248,
+      "h": 28,
+      "x": 144
+     },
+     "two_qubit": 248,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 6133,
+     "gates": 10780,
+     "counts": {
+      "cx": 4232,
+      "h": 1356,
+      "t": 2656,
+      "tdg": 1992,
+      "x": 544
+     },
+     "two_qubit": 4232,
+     "t_count": 4648
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 2561,
+     "gates": 3892,
+     "counts": {
+      "cx": 1736,
+      "h": 276,
+      "t": 992,
+      "tdg": 744,
+      "x": 144
+     },
+     "two_qubit": 1736,
+     "t_count": 1736
+    }
+   },
+   "full_k": 2
+  },
+  "16/three": {
+   "N": 16,
+   "M": 3,
+   "k": 1,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 93,
+      "gates": 93,
+      "counts": {
+       "cx": 61,
+       "mcx4": 32
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 133,
+      "gates": 147,
+      "counts": {
+       "ccx": 56,
+       "cx": 61,
+       "x": 30
+      },
+      "two_qubit": 61,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 1504,
+      "gates": 2589,
+      "counts": {
+       "cx": 1021,
+       "h": 320,
+       "t": 640,
+       "tdg": 480,
+       "x": 128
+      },
+      "two_qubit": 1021,
+      "t_count": 1120
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 2
+      },
+      "depth": 613,
+      "gates": 881,
+      "counts": {
+       "cx": 397,
+       "h": 62,
+       "t": 224,
+       "tdg": 168,
+       "x": 30
+      },
+      "two_qubit": 397,
+      "t_count": 392
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 4,
+      "counts": {
+       "ccx": 3,
+       "cx": 1
+      },
+      "two_qubit": 1,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 3,
+      "gates": 12,
+      "counts": {
+       "ccx": 3,
+       "cx": 1,
+       "x": 8
+      },
+      "two_qubit": 1,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 54,
+      "counts": {
+       "cx": 19,
+       "h": 6,
+       "t": 12,
+       "tdg": 9,
+       "x": 8
+      },
+      "two_qubit": 19,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 54,
+      "counts": {
+       "cx": 19,
+       "h": 6,
+       "t": 12,
+       "tdg": 9,
+       "x": 8
+      },
+      "two_qubit": 19,
+      "t_count": 21
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 18,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 19,
+      "registers": {
+       "idx": 4,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 187,
+     "gates": 195,
+     "counts": {
+      "ccx": 6,
+      "cx": 124,
+      "mcx4": 64,
+      "mcz3": 1
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 269,
+     "gates": 315,
+     "counts": {
+      "ccx": 121,
+      "cx": 124,
+      "h": 2,
+      "x": 68
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3036,
+     "gates": 5333,
+     "counts": {
+      "cx": 2098,
+      "h": 660,
+      "t": 1316,
+      "tdg": 987,
+      "x": 272
+     },
+     "two_qubit": 2098,
+     "t_count": 2303
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1250,
+     "gates": 1897,
+     "counts": {
+      "cx": 850,
+      "h": 132,
+      "t": 484,
+      "tdg": 363,
+      "x": 68
+     },
+     "two_qubit": 850,
+     "t_count": 847
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 17,
+     "counts": {
+      "h": 8,
+      "mcz3": 1,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 7,
+     "gates": 21,
+     "counts": {
+      "ccx": 3,
+      "h": 10,
+      "x": 8
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 63,
+     "counts": {
+      "cx": 18,
+      "h": 16,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    },
+    "clifford_t": {
+     "qubits": 19,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 1
+     },
+     "depth": 32,
+     "gates": 59,
+     "counts": {
+      "cx": 18,
+      "h": 12,
+      "t": 12,
+      "tdg": 9,
+      "x": 8
+     },
+     "two_qubit": 18,
+     "t_count": 21
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 192,
+     "gates": 212,
+     "counts": {
+      "ccx": 6,
+      "cx": 124,
+      "h": 8,
+      "mcx4": 64,
+      "mcz3": 2,
+      "x": 8
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 276,
+     "gates": 336,
+     "counts": {
+      "ccx": 124,
+      "cx": 124,
+      "h": 12,
+      "x": 76
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3066,
+     "gates": 5396,
+     "counts": {
+      "cx": 2116,
+      "h": 676,
+      "t": 1328,
+      "tdg": 996,
+      "x": 280
+     },
+     "two_qubit": 2116,
+     "t_count": 2324
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1280,
+     "gates": 1954,
+     "counts": {
+      "cx": 868,
+      "h": 142,
+      "t": 496,
+      "tdg": 372,
+      "x": 76
+     },
+     "two_qubit": 868,
+     "t_count": 868
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 193,
+     "gates": 216,
+     "counts": {
+      "ccx": 6,
+      "cx": 124,
+      "h": 12,
+      "mcx4": 64,
+      "mcz3": 2,
+      "x": 8
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 277,
+     "gates": 340,
+     "counts": {
+      "ccx": 124,
+      "cx": 124,
+      "h": 16,
+      "x": 76
+     },
+     "two_qubit": 124,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3067,
+     "gates": 5400,
+     "counts": {
+      "cx": 2116,
+      "h": 680,
+      "t": 1328,
+      "tdg": 996,
+      "x": 280
+     },
+     "two_qubit": 2116,
+     "t_count": 2324
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1281,
+     "gates": 1958,
+     "counts": {
+      "cx": 868,
+      "h": 146,
+      "t": 496,
+      "tdg": 372,
+      "x": 76
+     },
+     "two_qubit": 868,
+     "t_count": 868
+    }
+   },
+   "full_k": 1
+  },
+  "32/zero": {
+   "N": 32,
+   "M": 0,
+   "k": 0,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 211,
+      "gates": 211,
+      "counts": {
+       "cx": 147,
+       "mcx5": 64
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 299,
+      "gates": 329,
+      "counts": {
+       "ccx": 120,
+       "cx": 147,
+       "x": 62
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 4160,
+      "gates": 7187,
+      "counts": {
+       "cx": 2835,
+       "h": 896,
+       "t": 1792,
+       "tdg": 1344,
+       "x": 320
+      },
+      "two_qubit": 2835,
+      "t_count": 3136
+     },
+     "clifford_t": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 1323,
+      "gates": 1897,
+      "counts": {
+       "cx": 867,
+       "h": 128,
+       "t": 480,
+       "tdg": 360,
+       "x": 62
+      },
+      "two_qubit": 867,
+      "t_count": 840
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 4,
+      "counts": {
+       "ccx": 2,
+       "cx": 2
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 3,
+      "gates": 8,
+      "counts": {
+       "ccx": 2,
+       "cx": 2,
+       "x": 4
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 36,
+      "counts": {
+       "cx": 14,
+       "h": 4,
+       "t": 8,
+       "tdg": 6,
+       "x": 4
+      },
+      "two_qubit": 14,
+      "t_count": 14
+     },
+     "clifford_t": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 36,
+      "counts": {
+       "cx": 14,
+       "h": 4,
+       "t": 8,
+       "tdg": 6,
+       "x": 4
+      },
+      "two_qubit": 14,
+      "t_count": 14
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 423,
+     "gates": 431,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "mcx5": 128,
+      "mcz3": 1
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 601,
+     "gates": 675,
+     "counts": {
+      "ccx": 247,
+      "cx": 298,
+      "h": 2,
+      "x": 128
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8348,
+     "gates": 14493,
+     "counts": {
+      "cx": 5716,
+      "h": 1808,
+      "t": 3612,
+      "tdg": 2709,
+      "x": 648
+     },
+     "two_qubit": 5716,
+     "t_count": 6321
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2670,
+     "gates": 3895,
+     "counts": {
+      "cx": 1780,
+      "h": 258,
+      "t": 988,
+      "tdg": 741,
+      "x": 128
+     },
+     "two_qubit": 1780,
+     "t_count": 1729
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 21,
+     "counts": {
+      "h": 10,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 9,
+     "gates": 27,
+     "counts": {
+      "ccx": 5,
+      "h": 12,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 97,
+     "counts": {
+      "cx": 30,
+      "h": 22,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    },
+    "clifford_t": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 93,
+     "counts": {
+      "cx": 30,
+      "h": 18,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 428,
+     "gates": 452,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "h": 10,
+      "mcx5": 128,
+      "mcz3": 1,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 610,
+     "gates": 702,
+     "counts": {
+      "ccx": 252,
+      "cx": 298,
+      "h": 14,
+      "x": 138
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8396,
+     "gates": 14590,
+     "counts": {
+      "cx": 5746,
+      "h": 1830,
+      "t": 3632,
+      "tdg": 2724,
+      "x": 658
+     },
+     "two_qubit": 5746,
+     "t_count": 6356
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2718,
+     "gates": 3984,
+     "counts": {
+      "cx": 1810,
+      "h": 272,
+      "t": 1008,
+      "tdg": 756,
+      "x": 138
+     },
+     "two_qubit": 1810,
+     "t_count": 1764
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 429,
+     "gates": 457,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "h": 15,
+      "mcx5": 128,
+      "mcz3": 1,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 611,
+     "gates": 707,
+     "counts": {
+      "ccx": 252,
+      "cx": 298,
+      "h": 19,
+      "x": 138
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8397,
+     "gates": 14595,
+     "counts": {
+      "cx": 5746,
+      "h": 1835,
+      "t": 3632,
+      "tdg": 2724,
+      "x": 658
+     },
+     "two_qubit": 5746,
+     "t_count": 6356
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2719,
+     "gates": 3989,
+     "counts": {
+      "cx": 1810,
+      "h": 277,
+      "t": 1008,
+      "tdg": 756,
+      "x": 138
+     },
+     "two_qubit": 1810,
+     "t_count": 1764
+    }
+   },
+   "full_k": 1
+  },
+  "32/one": {
+   "N": 32,
+   "M": 1,
+   "k": 4,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 211,
+      "gates": 211,
+      "counts": {
+       "cx": 147,
+       "mcx5": 64
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 299,
+      "gates": 329,
+      "counts": {
+       "ccx": 120,
+       "cx": 147,
+       "x": 62
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 4160,
+      "gates": 7187,
+      "counts": {
+       "cx": 2835,
+       "h": 896,
+       "t": 1792,
+       "tdg": 1344,
+       "x": 320
+      },
+      "two_qubit": 2835,
+      "t_count": 3136
+     },
+     "clifford_t": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 1323,
+      "gates": 1897,
+      "counts": {
+       "cx": 867,
+       "h": 128,
+       "t": 480,
+       "tdg": 360,
+       "x": 62
+      },
+      "two_qubit": 867,
+      "t_count": 840
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 4,
+      "counts": {
+       "ccx": 2,
+       "cx": 2
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 3,
+      "gates": 8,
+      "counts": {
+       "ccx": 2,
+       "cx": 2,
+       "x": 4
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 36,
+      "counts": {
+       "cx": 14,
+       "h": 4,
+       "t": 8,
+       "tdg": 6,
+       "x": 4
+      },
+      "two_qubit": 14,
+      "t_count": 14
+     },
+     "clifford_t": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 12,
+      "gates": 36,
+      "counts": {
+       "cx": 14,
+       "h": 4,
+       "t": 8,
+       "tdg": 6,
+       "x": 4
+      },
+      "two_qubit": 14,
+      "t_count": 14
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 423,
+     "gates": 431,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "mcx5": 128,
+      "mcz3": 1
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 601,
+     "gates": 675,
+     "counts": {
+      "ccx": 247,
+      "cx": 298,
+      "h": 2,
+      "x": 128
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8348,
+     "gates": 14493,
+     "counts": {
+      "cx": 5716,
+      "h": 1808,
+      "t": 3612,
+      "tdg": 2709,
+      "x": 648
+     },
+     "two_qubit": 5716,
+     "t_count": 6321
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2670,
+     "gates": 3895,
+     "counts": {
+      "cx": 1780,
+      "h": 258,
+      "t": 988,
+      "tdg": 741,
+      "x": 128
+     },
+     "two_qubit": 1780,
+     "t_count": 1729
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 21,
+     "counts": {
+      "h": 10,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 9,
+     "gates": 27,
+     "counts": {
+      "ccx": 5,
+      "h": 12,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 97,
+     "counts": {
+      "cx": 30,
+      "h": 22,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    },
+    "clifford_t": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 93,
+     "counts": {
+      "cx": 30,
+      "h": 18,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 428,
+     "gates": 452,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "h": 10,
+      "mcx5": 128,
+      "mcz3": 1,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 610,
+     "gates": 702,
+     "counts": {
+      "ccx": 252,
+      "cx": 298,
+      "h": 14,
+      "x": 138
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8396,
+     "gates": 14590,
+     "counts": {
+      "cx": 5746,
+      "h": 1830,
+      "t": 3632,
+      "tdg": 2724,
+      "x": 658
+     },
+     "two_qubit": 5746,
+     "t_count": 6356
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2718,
+     "gates": 3984,
+     "counts": {
+      "cx": 1810,
+      "h": 272,
+      "t": 1008,
+      "tdg": 756,
+      "x": 138
+     },
+     "two_qubit": 1810,
+     "t_count": 1764
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 1713,
+     "gates": 1813,
+     "counts": {
+      "ccx": 16,
+      "cx": 1192,
+      "h": 45,
+      "mcx5": 512,
+      "mcz3": 4,
+      "mcz4": 4,
+      "x": 40
+     },
+     "two_qubit": 1192,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2441,
+     "gates": 2813,
+     "counts": {
+      "ccx": 1008,
+      "cx": 1192,
+      "h": 61,
+      "x": 552
+     },
+     "two_qubit": 1192,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 33585,
+     "gates": 58365,
+     "counts": {
+      "cx": 22984,
+      "h": 7325,
+      "t": 14528,
+      "tdg": 10896,
+      "x": 2632
+     },
+     "two_qubit": 22984,
+     "t_count": 25424
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 10873,
+     "gates": 15905,
+     "counts": {
+      "cx": 7240,
+      "h": 1057,
+      "t": 4032,
+      "tdg": 3024,
+      "x": 552
+     },
+     "two_qubit": 7240,
+     "t_count": 7056
+    }
+   },
+   "full_k": 4
+  },
+  "32/two": {
+   "N": 32,
+   "M": 2,
+   "k": 3,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 211,
+      "gates": 211,
+      "counts": {
+       "cx": 147,
+       "mcx5": 64
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 299,
+      "gates": 329,
+      "counts": {
+       "ccx": 120,
+       "cx": 147,
+       "x": 62
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 4160,
+      "gates": 7187,
+      "counts": {
+       "cx": 2835,
+       "h": 896,
+       "t": 1792,
+       "tdg": 1344,
+       "x": 320
+      },
+      "two_qubit": 2835,
+      "t_count": 3136
+     },
+     "clifford_t": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 1323,
+      "gates": 1897,
+      "counts": {
+       "cx": 867,
+       "h": 128,
+       "t": 480,
+       "tdg": 360,
+       "x": 62
+      },
+      "two_qubit": 867,
+      "t_count": 840
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 2,
+      "gates": 5,
+      "counts": {
+       "ccx": 2,
+       "cx": 2,
+       "mcx3": 1
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 6,
+      "gates": 15,
+      "counts": {
+       "ccx": 5,
+       "cx": 2,
+       "x": 8
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 40,
+      "gates": 85,
+      "counts": {
+       "cx": 32,
+       "h": 10,
+       "t": 20,
+       "tdg": 15,
+       "x": 8
+      },
+      "two_qubit": 32,
+      "t_count": 35
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 40,
+      "gates": 83,
+      "counts": {
+       "cx": 32,
+       "h": 8,
+       "t": 20,
+       "tdg": 15,
+       "x": 8
+      },
+      "two_qubit": 32,
+      "t_count": 35
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 423,
+     "gates": 433,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "mcx3": 2,
+      "mcx5": 128,
+      "mcz3": 1
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 611,
+     "gates": 687,
+     "counts": {
+      "ccx": 253,
+      "cx": 298,
+      "h": 2,
+      "x": 134
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8426,
+     "gates": 14591,
+     "counts": {
+      "cx": 5752,
+      "h": 1820,
+      "t": 3636,
+      "tdg": 2727,
+      "x": 656
+     },
+     "two_qubit": 5752,
+     "t_count": 6363
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2748,
+     "gates": 3983,
+     "counts": {
+      "cx": 1816,
+      "h": 262,
+      "t": 1012,
+      "tdg": 759,
+      "x": 134
+     },
+     "two_qubit": 1816,
+     "t_count": 1771
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 21,
+     "counts": {
+      "h": 10,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 9,
+     "gates": 27,
+     "counts": {
+      "ccx": 5,
+      "h": 12,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 97,
+     "counts": {
+      "cx": 30,
+      "h": 22,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    },
+    "clifford_t": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 93,
+     "counts": {
+      "cx": 30,
+      "h": 18,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 428,
+     "gates": 454,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "h": 10,
+      "mcx3": 2,
+      "mcx5": 128,
+      "mcz3": 1,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 620,
+     "gates": 714,
+     "counts": {
+      "ccx": 258,
+      "cx": 298,
+      "h": 14,
+      "x": 144
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8474,
+     "gates": 14688,
+     "counts": {
+      "cx": 5782,
+      "h": 1842,
+      "t": 3656,
+      "tdg": 2742,
+      "x": 666
+     },
+     "two_qubit": 5782,
+     "t_count": 6398
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2796,
+     "gates": 4072,
+     "counts": {
+      "cx": 1846,
+      "h": 276,
+      "t": 1032,
+      "tdg": 774,
+      "x": 144
+     },
+     "two_qubit": 1846,
+     "t_count": 1806
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 1285,
+     "gates": 1367,
+     "counts": {
+      "ccx": 12,
+      "cx": 894,
+      "h": 35,
+      "mcx3": 6,
+      "mcx5": 384,
+      "mcz3": 3,
+      "mcz4": 3,
+      "x": 30
+     },
+     "two_qubit": 894,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 1861,
+     "gates": 2147,
+     "counts": {
+      "ccx": 774,
+      "cx": 894,
+      "h": 47,
+      "x": 432
+     },
+     "two_qubit": 894,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 25423,
+     "gates": 44069,
+     "counts": {
+      "cx": 17346,
+      "h": 5531,
+      "t": 10968,
+      "tdg": 8226,
+      "x": 1998
+     },
+     "two_qubit": 17346,
+     "t_count": 19194
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8389,
+     "gates": 12197,
+     "counts": {
+      "cx": 5538,
+      "h": 809,
+      "t": 3096,
+      "tdg": 2322,
+      "x": 432
+     },
+     "two_qubit": 5538,
+     "t_count": 5418
+    }
+   },
+   "full_k": 3
+  },
+  "32/four": {
+   "N": 32,
+   "M": 4,
+   "k": 2,
+   "parts": {
+    "qrom": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 211,
+      "gates": 211,
+      "counts": {
+       "cx": 147,
+       "mcx5": 64
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 299,
+      "gates": 329,
+      "counts": {
+       "ccx": 120,
+       "cx": 147,
+       "x": 62
+      },
+      "two_qubit": 147,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 4160,
+      "gates": 7187,
+      "counts": {
+       "cx": 2835,
+       "h": 896,
+       "t": 1792,
+       "tdg": 1344,
+       "x": 320
+      },
+      "two_qubit": 2835,
+      "t_count": 3136
+     },
+     "clifford_t": {
+      "qubits": 22,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 3
+      },
+      "depth": 1323,
+      "gates": 1897,
+      "counts": {
+       "cx": 867,
+       "h": 128,
+       "t": 480,
+       "tdg": 360,
+       "x": 62
+      },
+      "two_qubit": 867,
+      "t_count": 840
+     }
+    },
+    "clauses": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 2,
+      "gates": 6,
+      "counts": {
+       "ccx": 2,
+       "cx": 2,
+       "mcx3": 2
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 8,
+      "gates": 18,
+      "counts": {
+       "ccx": 8,
+       "cx": 2,
+       "x": 8
+      },
+      "two_qubit": 2,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 58,
+      "gates": 130,
+      "counts": {
+       "cx": 50,
+       "h": 16,
+       "t": 32,
+       "tdg": 24,
+       "x": 8
+      },
+      "two_qubit": 50,
+      "t_count": 56
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 56,
+      "gates": 126,
+      "counts": {
+       "cx": 50,
+       "h": 12,
+       "t": 32,
+       "tdg": 24,
+       "x": 8
+      },
+      "two_qubit": 50,
+      "t_count": 56
+     }
+    },
+    "phase": {
+     "high": {
+      "qubits": 19,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1
+      },
+      "depth": 1,
+      "gates": 1,
+      "counts": {
+       "mcz3": 1
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "toffoli": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 3,
+      "gates": 5,
+      "counts": {
+       "ccx": 3,
+       "h": 2
+      },
+      "two_qubit": 0,
+      "t_count": 0
+     },
+     "clifford_t_raw": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 47,
+      "counts": {
+       "cx": 18,
+       "h": 8,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     },
+     "clifford_t": {
+      "qubits": 20,
+      "registers": {
+       "idx": 5,
+       "dept": 2,
+       "gpa": 3,
+       "age": 3,
+       "eligible": 1,
+       "c": 4,
+       "sel": 1,
+       "anc": 1
+      },
+      "depth": 29,
+      "gates": 43,
+      "counts": {
+       "cx": 18,
+       "h": 4,
+       "t": 12,
+       "tdg": 9
+      },
+      "two_qubit": 18,
+      "t_count": 21
+     }
+    }
+   },
+   "oracle": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 423,
+     "gates": 435,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "mcx3": 4,
+      "mcx5": 128,
+      "mcz3": 1
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 613,
+     "gates": 695,
+     "counts": {
+      "ccx": 259,
+      "cx": 298,
+      "h": 2,
+      "x": 136
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8460,
+     "gates": 14681,
+     "counts": {
+      "cx": 5788,
+      "h": 1832,
+      "t": 3660,
+      "tdg": 2745,
+      "x": 656
+     },
+     "two_qubit": 5788,
+     "t_count": 6405
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2774,
+     "gates": 4071,
+     "counts": {
+      "cx": 1852,
+      "h": 270,
+      "t": 1036,
+      "tdg": 777,
+      "x": 136
+     },
+     "two_qubit": 1852,
+     "t_count": 1813
+    }
+   },
+   "diffuser": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 5,
+     "gates": 21,
+     "counts": {
+      "h": 10,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 9,
+     "gates": 27,
+     "counts": {
+      "ccx": 5,
+      "h": 12,
+      "x": 10
+     },
+     "two_qubit": 0,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 97,
+     "counts": {
+      "cx": 30,
+      "h": 22,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    },
+    "clifford_t": {
+     "qubits": 21,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 50,
+     "gates": 93,
+     "counts": {
+      "cx": 30,
+      "h": 18,
+      "t": 20,
+      "tdg": 15,
+      "x": 10
+     },
+     "two_qubit": 30,
+     "t_count": 35
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 428,
+     "gates": 456,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "h": 10,
+      "mcx3": 4,
+      "mcx5": 128,
+      "mcz3": 1,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 622,
+     "gates": 722,
+     "counts": {
+      "ccx": 264,
+      "cx": 298,
+      "h": 14,
+      "x": 146
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8508,
+     "gates": 14778,
+     "counts": {
+      "cx": 5818,
+      "h": 1854,
+      "t": 3680,
+      "tdg": 2760,
+      "x": 666
+     },
+     "two_qubit": 5818,
+     "t_count": 6440
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2822,
+     "gates": 4160,
+     "counts": {
+      "cx": 1882,
+      "h": 284,
+      "t": 1056,
+      "tdg": 792,
+      "x": 146
+     },
+     "two_qubit": 1882,
+     "t_count": 1848
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 857,
+     "gates": 917,
+     "counts": {
+      "ccx": 8,
+      "cx": 596,
+      "h": 25,
+      "mcx3": 8,
+      "mcx5": 256,
+      "mcz3": 2,
+      "mcz4": 2,
+      "x": 20
+     },
+     "two_qubit": 596,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 1245,
+     "gates": 1449,
+     "counts": {
+      "ccx": 528,
+      "cx": 596,
+      "h": 33,
+      "x": 292
+     },
+     "two_qubit": 596,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 17017,
+     "gates": 29561,
+     "counts": {
+      "cx": 11636,
+      "h": 3713,
+      "t": 7360,
+      "tdg": 5520,
+      "x": 1332
+     },
+     "two_qubit": 11636,
+     "t_count": 12880
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 5645,
+     "gates": 8313,
+     "counts": {
+      "cx": 3764,
+      "h": 561,
+      "t": 2112,
+      "tdg": 1584,
+      "x": 292
+     },
+     "two_qubit": 3764,
+     "t_count": 3696
+    }
+   },
+   "full_k": 2
+  }
+ },
+ "scaling": {
+  "16": {
+   "k": 3,
+   "oracle": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 187,
+     "gates": 197,
+     "counts": {
+      "ccx": 6,
+      "cx": 126,
+      "mcx4": 64,
+      "mcz3": 1
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 269,
+     "gates": 319,
+     "counts": {
+      "ccx": 121,
+      "cx": 126,
+      "h": 2,
+      "x": 70
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3036,
+     "gates": 5335,
+     "counts": {
+      "cx": 2100,
+      "h": 660,
+      "t": 1316,
+      "tdg": 987,
+      "x": 272
+     },
+     "two_qubit": 2100,
+     "t_count": 2303
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1250,
+     "gates": 1901,
+     "counts": {
+      "cx": 852,
+      "h": 132,
+      "t": 484,
+      "tdg": 363,
+      "x": 70
+     },
+     "two_qubit": 852,
+     "t_count": 847
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 192,
+     "gates": 214,
+     "counts": {
+      "ccx": 6,
+      "cx": 126,
+      "h": 8,
+      "mcx4": 64,
+      "mcz3": 2,
+      "x": 8
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 276,
+     "gates": 340,
+     "counts": {
+      "ccx": 124,
+      "cx": 126,
+      "h": 12,
+      "x": 78
+     },
+     "two_qubit": 126,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3066,
+     "gates": 5398,
+     "counts": {
+      "cx": 2118,
+      "h": 676,
+      "t": 1328,
+      "tdg": 996,
+      "x": 280
+     },
+     "two_qubit": 2118,
+     "t_count": 2324
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 1280,
+     "gates": 1958,
+     "counts": {
+      "cx": 870,
+      "h": 142,
+      "t": 496,
+      "tdg": 372,
+      "x": 78
+     },
+     "two_qubit": 870,
+     "t_count": 868
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 18,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 577,
+     "gates": 646,
+     "counts": {
+      "ccx": 18,
+      "cx": 378,
+      "h": 28,
+      "mcx4": 192,
+      "mcz3": 6,
+      "x": 24
+     },
+     "two_qubit": 378,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 829,
+     "gates": 1024,
+     "counts": {
+      "ccx": 372,
+      "cx": 378,
+      "h": 40,
+      "x": 234
+     },
+     "two_qubit": 378,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 9199,
+     "gates": 16198,
+     "counts": {
+      "cx": 6354,
+      "h": 2032,
+      "t": 3984,
+      "tdg": 2988,
+      "x": 840
+     },
+     "two_qubit": 6354,
+     "t_count": 6972
+    },
+    "clifford_t": {
+     "qubits": 20,
+     "registers": {
+      "idx": 4,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 2
+     },
+     "depth": 3841,
+     "gates": 5854,
+     "counts": {
+      "cx": 2610,
+      "h": 406,
+      "t": 1488,
+      "tdg": 1116,
+      "x": 234
+     },
+     "two_qubit": 2610,
+     "t_count": 2604
+    }
+   },
+   "reference_seconds_per_iteration": 0.04447312399997827
+  },
+  "32": {
+   "k": 4,
+   "oracle": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 423,
+     "gates": 431,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "mcx5": 128,
+      "mcz3": 1
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 601,
+     "gates": 675,
+     "counts": {
+      "ccx": 247,
+      "cx": 298,
+      "h": 2,
+      "x": 128
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8348,
+     "gates": 14493,
+     "counts": {
+      "cx": 5716,
+      "h": 1808,
+      "t": 3612,
+      "tdg": 2709,
+      "x": 648
+     },
+     "two_qubit": 5716,
+     "t_count": 6321
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2670,
+     "gates": 3895,
+     "counts": {
+      "cx": 1780,
+      "h": 258,
+      "t": 988,
+      "tdg": 741,
+      "x": 128
+     },
+     "two_qubit": 1780,
+     "t_count": 1729
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 428,
+     "gates": 452,
+     "counts": {
+      "ccx": 4,
+      "cx": 298,
+      "h": 10,
+      "mcx5": 128,
+      "mcz3": 1,
+      "mcz4": 1,
+      "x": 10
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 610,
+     "gates": 702,
+     "counts": {
+      "ccx": 252,
+      "cx": 298,
+      "h": 14,
+      "x": 138
+     },
+     "two_qubit": 298,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 8396,
+     "gates": 14590,
+     "counts": {
+      "cx": 5746,
+      "h": 1830,
+      "t": 3632,
+      "tdg": 2724,
+      "x": 658
+     },
+     "two_qubit": 5746,
+     "t_count": 6356
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2718,
+     "gates": 3984,
+     "counts": {
+      "cx": 1810,
+      "h": 272,
+      "t": 1008,
+      "tdg": 756,
+      "x": 138
+     },
+     "two_qubit": 1810,
+     "t_count": 1764
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 19,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 1713,
+     "gates": 1813,
+     "counts": {
+      "ccx": 16,
+      "cx": 1192,
+      "h": 45,
+      "mcx5": 512,
+      "mcz3": 4,
+      "mcz4": 4,
+      "x": 40
+     },
+     "two_qubit": 1192,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 2441,
+     "gates": 2813,
+     "counts": {
+      "ccx": 1008,
+      "cx": 1192,
+      "h": 61,
+      "x": 552
+     },
+     "two_qubit": 1192,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 33585,
+     "gates": 58365,
+     "counts": {
+      "cx": 22984,
+      "h": 7325,
+      "t": 14528,
+      "tdg": 10896,
+      "x": 2632
+     },
+     "two_qubit": 22984,
+     "t_count": 25424
+    },
+    "clifford_t": {
+     "qubits": 22,
+     "registers": {
+      "idx": 5,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 3
+     },
+     "depth": 10873,
+     "gates": 15905,
+     "counts": {
+      "cx": 7240,
+      "h": 1057,
+      "t": 4032,
+      "tdg": 3024,
+      "x": 552
+     },
+     "two_qubit": 7240,
+     "t_count": 7056
+    }
+   },
+   "reference_seconds_per_iteration": 0.19710575899989635
+  },
+  "64": {
+   "k": 6,
+   "oracle": {
+    "high": {
+     "qubits": 20,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 775,
+     "gates": 783,
+     "counts": {
+      "ccx": 4,
+      "cx": 522,
+      "mcx3": 2,
+      "mcx6": 254,
+      "mcz3": 1
+     },
+     "two_qubit": 522,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 1151,
+     "gates": 1293,
+     "counts": {
+      "ccx": 507,
+      "cx": 522,
+      "h": 2,
+      "x": 262
+     },
+     "two_qubit": 522,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 21164,
+     "gates": 36553,
+     "counts": {
+      "cx": 14316,
+      "h": 4600,
+      "t": 9196,
+      "tdg": 6897,
+      "x": 1544
+     },
+     "two_qubit": 14316,
+     "t_count": 16093
+    },
+    "clifford_t": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 5424,
+     "gates": 7899,
+     "counts": {
+      "cx": 3564,
+      "h": 524,
+      "t": 2028,
+      "tdg": 1521,
+      "x": 262
+     },
+     "two_qubit": 3564,
+     "t_count": 3549
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 20,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 780,
+     "gates": 808,
+     "counts": {
+      "ccx": 4,
+      "cx": 522,
+      "h": 12,
+      "mcx3": 2,
+      "mcx6": 254,
+      "mcz3": 1,
+      "mcz5": 1,
+      "x": 12
+     },
+     "two_qubit": 522,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 1162,
+     "gates": 1326,
+     "counts": {
+      "ccx": 514,
+      "cx": 522,
+      "h": 16,
+      "x": 274
+     },
+     "two_qubit": 522,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 21230,
+     "gates": 36684,
+     "counts": {
+      "cx": 14358,
+      "h": 4628,
+      "t": 9224,
+      "tdg": 6918,
+      "x": 1556
+     },
+     "two_qubit": 14358,
+     "t_count": 16142
+    },
+    "clifford_t": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 5490,
+     "gates": 8020,
+     "counts": {
+      "cx": 3606,
+      "h": 542,
+      "t": 2056,
+      "tdg": 1542,
+      "x": 274
+     },
+     "two_qubit": 3606,
+     "t_count": 3598
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 20,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 4681,
+     "gates": 4854,
+     "counts": {
+      "ccx": 24,
+      "cx": 3132,
+      "h": 78,
+      "mcx3": 12,
+      "mcx6": 1524,
+      "mcz3": 6,
+      "mcz5": 6,
+      "x": 72
+     },
+     "two_qubit": 3132,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 6973,
+     "gates": 7962,
+     "counts": {
+      "ccx": 3084,
+      "cx": 3132,
+      "h": 102,
+      "x": 1644
+     },
+     "two_qubit": 3132,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 127381,
+     "gates": 220110,
+     "counts": {
+      "cx": 86148,
+      "h": 27774,
+      "t": 55344,
+      "tdg": 41508,
+      "x": 9336
+     },
+     "two_qubit": 86148,
+     "t_count": 96852
+    },
+    "clifford_t": {
+     "qubits": 24,
+     "registers": {
+      "idx": 6,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 4
+     },
+     "depth": 32941,
+     "gates": 48046,
+     "counts": {
+      "cx": 21636,
+      "h": 3178,
+      "t": 12336,
+      "tdg": 9252,
+      "x": 1644
+     },
+     "two_qubit": 21636,
+     "t_count": 21588
+    }
+   },
+   "reference_seconds_per_iteration": null
+  },
+  "128": {
+   "k": 8,
+   "oracle": {
+    "high": {
+     "qubits": 21,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 1529,
+     "gates": 1537,
+     "counts": {
+      "ccx": 4,
+      "cx": 1024,
+      "mcx3": 2,
+      "mcx7": 506,
+      "mcz3": 1
+     },
+     "two_qubit": 1024,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 2289,
+     "gates": 2559,
+     "counts": {
+      "ccx": 1015,
+      "cx": 1024,
+      "h": 2,
+      "x": 518
+     },
+     "two_qubit": 1024,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 51192,
+     "gates": 88275,
+     "counts": {
+      "cx": 34498,
+      "h": 11160,
+      "t": 22316,
+      "tdg": 16737,
+      "x": 3564
+     },
+     "two_qubit": 34498,
+     "t_count": 39053
+    },
+    "clifford_t": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 10878,
+     "gates": 15775,
+     "counts": {
+      "cx": 7114,
+      "h": 1038,
+      "t": 4060,
+      "tdg": 3045,
+      "x": 518
+     },
+     "two_qubit": 7114,
+     "t_count": 7105
+    }
+   },
+   "iteration": {
+    "high": {
+     "qubits": 21,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 1534,
+     "gates": 1566,
+     "counts": {
+      "ccx": 4,
+      "cx": 1024,
+      "h": 14,
+      "mcx3": 2,
+      "mcx7": 506,
+      "mcz3": 1,
+      "mcz6": 1,
+      "x": 14
+     },
+     "two_qubit": 1024,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 2302,
+     "gates": 2598,
+     "counts": {
+      "ccx": 1024,
+      "cx": 1024,
+      "h": 18,
+      "x": 532
+     },
+     "two_qubit": 1024,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 51276,
+     "gates": 88440,
+     "counts": {
+      "cx": 34552,
+      "h": 11194,
+      "t": 22352,
+      "tdg": 16764,
+      "x": 3578
+     },
+     "two_qubit": 34552,
+     "t_count": 39116
+    },
+    "clifford_t": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 10962,
+     "gates": 15928,
+     "counts": {
+      "cx": 7168,
+      "h": 1060,
+      "t": 4096,
+      "tdg": 3072,
+      "x": 532
+     },
+     "two_qubit": 7168,
+     "t_count": 7168
+    }
+   },
+   "full": {
+    "high": {
+     "qubits": 21,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1
+     },
+     "depth": 12273,
+     "gates": 12535,
+     "counts": {
+      "ccx": 32,
+      "cx": 8192,
+      "h": 119,
+      "mcx3": 16,
+      "mcx7": 4048,
+      "mcz3": 8,
+      "mcz6": 8,
+      "x": 112
+     },
+     "two_qubit": 8192,
+     "t_count": 0
+    },
+    "toffoli": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 18417,
+     "gates": 20791,
+     "counts": {
+      "ccx": 8192,
+      "cx": 8192,
+      "h": 151,
+      "x": 4256
+     },
+     "two_qubit": 8192,
+     "t_count": 0
+    },
+    "clifford_t_raw": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 410209,
+     "gates": 707527,
+     "counts": {
+      "cx": 276416,
+      "h": 89559,
+      "t": 178816,
+      "tdg": 134112,
+      "x": 28624
+     },
+     "two_qubit": 276416,
+     "t_count": 312928
+    },
+    "clifford_t": {
+     "qubits": 26,
+     "registers": {
+      "idx": 7,
+      "dept": 2,
+      "gpa": 3,
+      "age": 3,
+      "eligible": 1,
+      "c": 4,
+      "sel": 1,
+      "anc": 5
+     },
+     "depth": 87697,
+     "gates": 127305,
+     "counts": {
+      "cx": 57344,
+      "h": 8361,
+      "t": 32768,
+      "tdg": 24576,
+      "x": 4256
+     },
+     "two_qubit": 57344,
+     "t_count": 57344
+    }
+   },
+   "reference_seconds_per_iteration": null
+  }
+ },
+ "mcx_table": [
+  {
+   "controls": 1,
+   "ancillas": 0,
+   "toffoli": {
+    "qubits": 2,
+    "registers": {
+     "c": 1,
+     "t": 1
+    },
+    "depth": 1,
+    "gates": 1,
+    "counts": {
+     "cx": 1
+    },
+    "two_qubit": 1,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 2,
+    "registers": {
+     "c": 1,
+     "t": 1
+    },
+    "depth": 1,
+    "gates": 1,
+    "counts": {
+     "cx": 1
+    },
+    "two_qubit": 1,
+    "t_count": 0
+   }
+  },
+  {
+   "controls": 2,
+   "ancillas": 0,
+   "toffoli": {
+    "qubits": 3,
+    "registers": {
+     "c": 2,
+     "t": 1
+    },
+    "depth": 1,
+    "gates": 1,
+    "counts": {
+     "ccx": 1
+    },
+    "two_qubit": 0,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 3,
+    "registers": {
+     "c": 2,
+     "t": 1
+    },
+    "depth": 11,
+    "gates": 15,
+    "counts": {
+     "cx": 6,
+     "h": 2,
+     "t": 4,
+     "tdg": 3
+    },
+    "two_qubit": 6,
+    "t_count": 7
+   }
+  },
+  {
+   "controls": 3,
+   "ancillas": 1,
+   "toffoli": {
+    "qubits": 5,
+    "registers": {
+     "c": 3,
+     "t": 1,
+     "anc": 1
+    },
+    "depth": 3,
+    "gates": 3,
+    "counts": {
+     "ccx": 3
+    },
+    "two_qubit": 0,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 5,
+    "registers": {
+     "c": 3,
+     "t": 1,
+     "anc": 1
+    },
+    "depth": 29,
+    "gates": 45,
+    "counts": {
+     "cx": 18,
+     "h": 6,
+     "t": 12,
+     "tdg": 9
+    },
+    "two_qubit": 18,
+    "t_count": 21
+   }
+  },
+  {
+   "controls": 4,
+   "ancillas": 2,
+   "toffoli": {
+    "qubits": 7,
+    "registers": {
+     "c": 4,
+     "t": 1,
+     "anc": 2
+    },
+    "depth": 5,
+    "gates": 5,
+    "counts": {
+     "ccx": 5
+    },
+    "two_qubit": 0,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 7,
+    "registers": {
+     "c": 4,
+     "t": 1,
+     "anc": 2
+    },
+    "depth": 47,
+    "gates": 75,
+    "counts": {
+     "cx": 30,
+     "h": 10,
+     "t": 20,
+     "tdg": 15
+    },
+    "two_qubit": 30,
+    "t_count": 35
+   }
+  },
+  {
+   "controls": 5,
+   "ancillas": 3,
+   "toffoli": {
+    "qubits": 9,
+    "registers": {
+     "c": 5,
+     "t": 1,
+     "anc": 3
+    },
+    "depth": 7,
+    "gates": 7,
+    "counts": {
+     "ccx": 7
+    },
+    "two_qubit": 0,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 9,
+    "registers": {
+     "c": 5,
+     "t": 1,
+     "anc": 3
+    },
+    "depth": 65,
+    "gates": 105,
+    "counts": {
+     "cx": 42,
+     "h": 14,
+     "t": 28,
+     "tdg": 21
+    },
+    "two_qubit": 42,
+    "t_count": 49
+   }
+  },
+  {
+   "controls": 6,
+   "ancillas": 4,
+   "toffoli": {
+    "qubits": 11,
+    "registers": {
+     "c": 6,
+     "t": 1,
+     "anc": 4
+    },
+    "depth": 9,
+    "gates": 9,
+    "counts": {
+     "ccx": 9
+    },
+    "two_qubit": 0,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 11,
+    "registers": {
+     "c": 6,
+     "t": 1,
+     "anc": 4
+    },
+    "depth": 83,
+    "gates": 135,
+    "counts": {
+     "cx": 54,
+     "h": 18,
+     "t": 36,
+     "tdg": 27
+    },
+    "two_qubit": 54,
+    "t_count": 63
+   }
+  },
+  {
+   "controls": 7,
+   "ancillas": 5,
+   "toffoli": {
+    "qubits": 13,
+    "registers": {
+     "c": 7,
+     "t": 1,
+     "anc": 5
+    },
+    "depth": 11,
+    "gates": 11,
+    "counts": {
+     "ccx": 11
+    },
+    "two_qubit": 0,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 13,
+    "registers": {
+     "c": 7,
+     "t": 1,
+     "anc": 5
+    },
+    "depth": 101,
+    "gates": 165,
+    "counts": {
+     "cx": 66,
+     "h": 22,
+     "t": 44,
+     "tdg": 33
+    },
+    "two_qubit": 66,
+    "t_count": 77
+   }
+  },
+  {
+   "controls": 8,
+   "ancillas": 6,
+   "toffoli": {
+    "qubits": 15,
+    "registers": {
+     "c": 8,
+     "t": 1,
+     "anc": 6
+    },
+    "depth": 13,
+    "gates": 13,
+    "counts": {
+     "ccx": 13
+    },
+    "two_qubit": 0,
+    "t_count": 0
+   },
+   "clifford_t": {
+    "qubits": 15,
+    "registers": {
+     "c": 8,
+     "t": 1,
+     "anc": 6
+    },
+    "depth": 119,
+    "gates": 195,
+    "counts": {
+     "cx": 78,
+     "h": 26,
+     "t": 52,
+     "tdg": 39
+    },
+    "two_qubit": 78,
+    "t_count": 91
+   }
+  }
+ ],
+ "decomposed_check": {
+  "query": "16/one",
+  "qubits": 20,
+  "gates": 1901,
+  "max_abs_error": 3.233191286468952e-15,
+  "compile_seconds": 7.266237214000284,
+  "run_seconds": 3.019790456999999
+ }
+}
